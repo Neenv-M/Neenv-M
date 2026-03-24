@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Neenv Mimani
 
-<!--
-**Neenv-M/Neenv-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First year B.Tech student at VIT Bhopal University
+🔐 Specializing in Cyber Security and Digital Forensics
+📍 Bhopal, India
 
-Here are some ideas to get you started:
+## About Me
+I am a first year engineering student interested in cyber security, networking and Linux. I want to learn ethical hacking and build projects over the next four years.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Full Stack Programming
+- Networking fundamentals
+- GitHub basics
+- How to make an online professional presence
